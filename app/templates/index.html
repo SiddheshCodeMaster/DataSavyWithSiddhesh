@@ -1,432 +1,481 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Siddhesh Shankar · Data Scientist</title>
-   <link rel="icon" href="{{ url_for('static', filename='images/icon.png') }}" type="image/x-icon">
-   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-   <!-- Google tag (gtag.js) -->
-   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HZCS4BR0LB"></script>
-   <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Siddhesh Shankar · Data Scientist</title>
+        <link rel="icon" href="{{ url_for('static', filename='images/icon.png') }}" type="image/x-icon" />
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-HZCS4BR0LB"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag("js", new Date());
 
-      gtag('config', 'G-HZCS4BR0LB');
-   </script>
-</head>
-<body>
-
-<!-- ═══════════════════════════════════════
+            gtag("config", "G-HZCS4BR0LB");
+        </script>
+    </head>
+    <body>
+        <!-- ═══════════════════════════════════════
      NAVBAR
 ════════════════════════════════════════ -->
-<nav class="navbar" id="navbar">
-   <a href="#home" class="nav-logo">
-      <span class="logo-mark">
-         <img src="static/images/Logo.png">
-      </span>
-      DataSavyWithSiddhesh
-   </a>
-   <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#blogs">Writing</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li>
-         <a href="{{ url_for('static', filename='resume/Siddhesh_Shankar_Resume.pdf') }}"
-            download class="nav-cta">Resume ↓</a>
-      </li>
-   </ul>
-</nav>
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="nav-logo">
+                <span class="logo-mark">
+                    <img src="static/images/Logo.png" />
+                </span>
+                DataSavyWithSiddhesh
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#blogs">Writing</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a
+                        href="{{ url_for('static', filename='resume/Siddhesh_Shankar_Resume.pdf') }}"
+                        download
+                        class="nav-cta"
+                        >Resume ↓</a
+                    >
+                </li>
+            </ul>
+        </nav>
 
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      HERO
 ════════════════════════════════════════ -->
-<div id="home">
-   <div class="hero-section">
+        <div id="home">
+            <div class="hero-section">
+                <!-- Left: headline — each child staggers in on load -->
+                <div class="hero-left">
+                    <div class="hero-eyebrow hero-animate">
+                        <div class="hero-eyebrow-dot"></div>
+                        <span class="hero-eyebrow-text">Open to Full-Time Opportunities</span>
+                    </div>
+                    <h1 class="hero-name hero-animate">Siddhesh<br />Shankar</h1>
+                    <p class="hero-role hero-animate">Data Scientist<br />& Product Analytics</p>
+                    <p class="hero-desc hero-animate">
+                        Turning data into clarity and code into scalable systems. I build solutions that are smart,
+                        fast, and impactful — from production ML pipelines to agentic AI applications.
+                    </p>
+                    <div class="hero-actions hero-animate">
+                        <a href="#projects" class="btn-primary">View My Work →</a>
+                        <a href="#contact" class="btn-ghost"
+                            >Hire Me <i class="fa-solid fa-arrow-right" style="font-size: 10px"></i
+                        ></a>
+                    </div>
+                </div>
 
-      <!-- Left: headline — each child staggers in on load -->
-      <div class="hero-left">
-         <div class="hero-eyebrow hero-animate">
-            <div class="hero-eyebrow-dot"></div>
-            <span class="hero-eyebrow-text">Open to Full-Time Opportunities</span>
-         </div>
-         <h1 class="hero-name hero-animate">Siddhesh<br>Shankar</h1>
-         <p class="hero-role hero-animate">Data Scientist<br>& Product Analytics</p>
-         <p class="hero-desc hero-animate">
-            Turning data into clarity and code into scalable systems.
-            I build solutions that are smart, fast, and impactful —
-            from production ML pipelines to agentic AI applications.
-         </p>
-         <div class="hero-actions hero-animate">
-            <a href="#projects" class="btn-primary">View My Work →</a>
-            <a href="#contact" class="btn-ghost">Hire Me <i class="fa-solid fa-arrow-right" style="font-size:10px;"></i></a>
-         </div>
-      </div>
+                <!-- Right: stat card grid -->
+                <div class="hero-right hero-animate" style="animation-delay: 0.55s">
+                    <!-- Profile banner -->
+                    <div class="profile-card">
+                        <img
+                            src="{{ url_for('static', filename='images/main_profile.jpeg') }}"
+                            alt="Siddhesh Shankar"
+                        />
+                        <div class="profile-card-info">
+                            <div class="profile-card-name">Siddhesh Shankar</div>
+                            <div class="profile-card-role">Product Analyst · Ex-Oracle</div>
+                        </div>
+                        <div class="status-pill">
+                            <div class="status-dot"></div>
+                            Available
+                        </div>
+                    </div>
 
-      <!-- Right: stat card grid -->
-      <div class="hero-right hero-animate" style="animation-delay:0.55s;">
-
-         <!-- Profile banner -->
-         <div class="profile-card">
-            <img src="{{ url_for('static', filename='images/main_profile.jpeg') }}" alt="Siddhesh Shankar">
-            <div class="profile-card-info">
-               <div class="profile-card-name">Siddhesh Shankar</div>
-               <div class="profile-card-role">Product Analyst · Ex-Oracle</div>
-            </div>
-            <div class="status-pill">
-               <div class="status-dot"></div>
-               Available
-            </div>
-         </div>
-
-         <!-- Stats -->
-         <div class="stat-card">
-            <div class="stat-num">MS</div>
-            <div class="stat-label">UIUC · Fall 2026</div>
-         </div>
-         <div class="stat-card">
-            <div class="stat-num">2+</div>
-            <div class="stat-label">Years at Oracle Financial Services</div>
-         </div>
-         <!-- <div class="stat-card">
+                    <!-- Stats -->
+                    <div class="stat-card">
+                        <div class="stat-num">MS</div>
+                        <div class="stat-label">UIUC · Fall 2026</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">2+</div>
+                        <div class="stat-label">Years at Oracle Financial Services</div>
+                    </div>
+                    <!-- <div class="stat-card">
             <div class="stat-num">9+</div>
             <div class="stat-label">Open Source Projects</div>
          </div> -->
-         <div class="stat-card accent-card">
-            <div class="stat-icon">⚽</div>
-            <div class="stat-num" style="font-size:26px; margin-bottom:4px;">Gold &<br>Silver</div>
-            <div class="stat-label">Tournament Medal · Goalkeeper</div>
-         </div>
-      </div>
-   </div>
-</div>
+                    <div class="stat-card accent-card">
+                        <div class="stat-icon">⚽</div>
+                        <div class="stat-num" style="font-size: 26px; margin-bottom: 4px">Gold &<br />Silver</div>
+                        <div class="stat-label">Tournament Medal · Goalkeeper</div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<div class="divider"></div>
+        <div class="divider"></div>
 
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      ABOUT
 ════════════════════════════════════════ -->
-<div class="section reveal" id="about" data-animate>
-   <div class="section-label">About</div>
-   <div class="about-grid">
+        <div class="section reveal" id="about" data-animate>
+            <div class="section-label">About</div>
+            <div class="about-grid">
+                <!-- Photo col -->
+                <div class="about-left">
+                    <img
+                        src="{{ url_for('static', filename='images/about_me.jpeg') }}"
+                        alt="Siddhesh Shankar"
+                        class="about-photo"
+                    />
+                    <div class="about-socials">
+                        <a href="https://linkedin.com/in/siddheshshankar" target="_blank">
+                            <i class="fa-brands fa-linkedin"></i
+                        ></a>
+                        <a href="https://github.com/SiddheshCodeMaster" target="_blank">
+                            <i class="fa-brands fa-github"></i
+                        ></a>
+                        <a href="https://medium.com/@siddhesh.codemaster.github" target="_blank">
+                            <i class="fa-brands fa-medium"></i
+                        ></a>
+                        <a href="mailto:shankarsiddhesh1606@gmail.com"> <i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
 
-      <!-- Photo col -->
-      <div class="about-left">
-         <img src="{{ url_for('static', filename='images/about_me.jpeg') }}"
-              alt="Siddhesh Shankar" class="about-photo">
-         <div class="about-socials">
-            <a href="https://linkedin.com/in/siddheshshankar" target="_blank">
-               <i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/SiddheshCodeMaster" target="_blank">
-               <i class="fa-brands fa-github"></i></a>
-            <a href="https://medium.com/@siddhesh.codemaster.github" target="_blank">
-               <i class="fa-brands fa-medium"></i></a>
-            <a href="mailto:shankarsiddhesh1606@gmail.com">
-               <i class="fa-solid fa-envelope"></i></a>
-         </div>
-      </div>
+                <!-- Text col -->
+                <div class="about-right">
+                    <h2 class="section-title">Data-driven.<br />Backend-powered.</h2>
+                    <div class="about-body">
+                        <p>
+                            I'm a <strong>data-driven builder</strong> with a caffeine-fueled passion for
+                            <strong>data science</strong>, <strong>backend engineering</strong>, and
+                            <strong>lifelong learning</strong>. Whether it's crunching numbers, decoding patterns, or
+                            debugging pipelines at 2 AM — I'm all in for the thrill of the tech chase. 🚀
+                        </p>
+                        <p>
+                            <strong>Data tells stories</strong>, and I'm here to be the translator. From building ML
+                            models that actually behave 🤖 to visualizing insights that make stakeholders go "Whoa!" —
+                            I'm obsessed with turning <em>raw data into real-world impact</em>.
+                        </p>
+                        <p>
+                            I hold a <strong>B.Tech in Computer Science with Honors in Data Science</strong>
+                            from Symbiosis Institute of Technology, Pune. By day I was an Associate Consultant at Oracle
+                            Financial Services; now I'm heading to
+                            <strong>UIUC</strong> for my MS in Information Management — Fall 2026.
+                        </p>
+                        <p>
+                            Databases? All in. MongoDB, MySQL, PostgreSQL, or a humble .csv — I thrive on surfacing
+                            optimized order from structured chaos. Off the terminal, you'll catch me on the football
+                            pitch. ⚽
+                        </p>
+                    </div>
+                    <div class="about-chips">
+                        <span class="about-chip">Python</span>
+                        <span class="about-chip">Machine Learning</span>
+                        <span class="about-chip">Data Engineering</span>
+                        <span class="about-chip">Flask / FastAPI</span>
+                        <span class="about-chip">MongoDB</span>
+                        <span class="about-chip">LLM Agents</span>
+                        <span class="about-chip">Oracle DB</span>
+                        <span class="about-chip">Streamlit</span>
+                        <span class="about-chip">Docker</span>
+                        <!-- <span class="about-chip">Football ⚽</span> -->
+                    </div>
+                </div>
+            </div>
+        </div>
 
-      <!-- Text col -->
-      <div class="about-right">
-         <h2 class="section-title">Data-driven.<br>Backend-powered.</h2>
-         <div class="about-body">
-            <p>
-               I'm a <strong>data-driven builder</strong> with a caffeine-fueled passion for
-               <strong>data science</strong>, <strong>backend engineering</strong>, and
-               <strong>lifelong learning</strong>. Whether it's crunching numbers, decoding
-               patterns, or debugging pipelines at 2 AM — I'm all in for the thrill of the
-               tech chase. 🚀
-            </p>
-            <p>
-               <strong>Data tells stories</strong>, and I'm here to be the translator.
-               From building ML models that actually behave 🤖 to visualizing insights that
-               make stakeholders go "Whoa!" — I'm obsessed with turning
-               <em>raw data into real-world impact</em>.
-            </p>
-            <p>
-               I hold a <strong>B.Tech in Computer Science with Honors in Data Science</strong>
-               from Symbiosis Institute of Technology, Pune. By day I was an Associate
-               Consultant at Oracle Financial Services; now I'm heading to
-               <strong>UIUC</strong> for my MS in Information Management — Fall 2026.
-            </p>
-            <p>
-               Databases? All in. MongoDB, MySQL, PostgreSQL, or a humble .csv — I thrive
-               on surfacing optimized order from structured chaos. Off the terminal, you'll
-               catch me on the football pitch. ⚽
-            </p>
-         </div>
-         <div class="about-chips">
-            <span class="about-chip">Python</span>
-            <span class="about-chip">Machine Learning</span>
-            <span class="about-chip">Data Engineering</span>
-            <span class="about-chip">Flask / FastAPI</span>
-            <span class="about-chip">MongoDB</span>
-            <span class="about-chip">LLM Agents</span>
-            <span class="about-chip">Oracle DB</span>
-            <span class="about-chip">Streamlit</span>
-            <span class="about-chip">Docker</span>
-            <!-- <span class="about-chip">Football ⚽</span> -->
-         </div>
-      </div>
+        <div class="divider"></div>
 
-   </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      SKILLS
 ════════════════════════════════════════ -->
-<div class="section reveal" id="skills" data-animate>
-   <div class="section-label">Skills</div>
-   <h2 class="section-title">The Toolkit</h2>
-   <p class="section-subtitle">A full-stack data skill set — from model training to production deployment.</p>
+        <div class="section reveal" id="skills" data-animate>
+            <div class="section-label">Skills</div>
+            <h2 class="section-title">The Toolkit</h2>
+            <p class="section-subtitle">A full-stack data skill set — from model training to production deployment.</p>
 
-   <div class="skills-grid">
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-title"><span class="skill-icon">💻</span> Languages</h3>
+                    <div class="skill-tags">
+                        <span>Python</span><span>R</span><span>JavaScript</span><span>SQL</span>
+                    </div>
+                </div>
 
-      <div class="skill-category">
-         <h3 class="skill-title"><span class="skill-icon">💻</span> Languages</h3>
-         <div class="skill-tags">
-            <span>Python</span><span>R</span><span>JavaScript</span><span>SQL</span>
-         </div>
-      </div>
+                <div class="skill-category">
+                    <h3 class="skill-title"><span class="skill-icon">📊</span> Data Science & ML</h3>
+                    <div class="skill-tags">
+                        <span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span> <span>TensorFlow</span
+                        ><span>PyTorch</span><span>Matplotlib</span><span>Seaborn</span>
+                    </div>
+                </div>
 
-      <div class="skill-category">
-         <h3 class="skill-title"><span class="skill-icon">📊</span> Data Science & ML</h3>
-         <div class="skill-tags">
-            <span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span>
-            <span>TensorFlow</span><span>PyTorch</span><span>Matplotlib</span><span>Seaborn</span>
-         </div>
-      </div>
+                <div class="skill-category">
+                    <h3 class="skill-title"><span class="skill-icon">⚙️</span> Data Engineering</h3>
+                    <div class="skill-tags">
+                        <span>ETL Pipelines</span><span>Data Warehousing</span> <span>API Development</span
+                        ><span>Stream Processing</span>
+                    </div>
+                </div>
 
-      <div class="skill-category">
-         <h3 class="skill-title"><span class="skill-icon">⚙️</span> Data Engineering</h3>
-         <div class="skill-tags">
-            <span>ETL Pipelines</span><span>Data Warehousing</span>
-            <span>API Development</span><span>Stream Processing</span>
-         </div>
-      </div>
+                <div class="skill-category">
+                    <h3 class="skill-title"><span class="skill-icon">🧠</span> Backend Development</h3>
+                    <div class="skill-tags">
+                        <span>Flask</span><span>FastAPI</span><span>REST APIs</span><span>Microservices</span>
+                    </div>
+                </div>
 
-      <div class="skill-category">
-         <h3 class="skill-title"><span class="skill-icon">🧠</span> Backend Development</h3>
-         <div class="skill-tags">
-            <span>Flask</span><span>FastAPI</span><span>REST APIs</span><span>Microservices</span>
-         </div>
-      </div>
+                <div class="skill-category">
+                    <h3 class="skill-title"><span class="skill-icon">🗄️</span> Databases</h3>
+                    <div class="skill-tags">
+                        <span>MySQL</span><span>MongoDB</span><span>PostgreSQL</span><span>Oracle DB</span>
+                    </div>
+                </div>
 
-      <div class="skill-category">
-         <h3 class="skill-title"><span class="skill-icon">🗄️</span> Databases</h3>
-         <div class="skill-tags">
-            <span>MySQL</span><span>MongoDB</span><span>PostgreSQL</span><span>Oracle DB</span>
-         </div>
-      </div>
+                <div class="skill-category">
+                    <h3 class="skill-title"><span class="skill-icon">☁️</span> Tools & Cloud</h3>
+                    <div class="skill-tags">
+                        <span>Git</span><span>Docker</span><span>Linux</span><span>Streamlit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-      <div class="skill-category">
-         <h3 class="skill-title"><span class="skill-icon">☁️</span> Tools & Cloud</h3>
-         <div class="skill-tags">
-            <span>Git</span><span>Docker</span><span>Linux</span><span>Streamlit</span>
-         </div>
-      </div>
+        <div class="divider"></div>
 
-   </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      PROJECTS
 ════════════════════════════════════════ -->
-<div class="section reveal" id="projects" data-animate>
-   <div class="section-label">Projects</div>
-   <h2 class="section-title">Selected Work</h2>
-   <p class="section-subtitle">Data Science, Agentic AI, and Engineering projects built for real-world impact.</p>
+        <div class="section reveal" id="projects" data-animate>
+            <div class="section-label">Projects</div>
+            <h2 class="section-title">Selected Work</h2>
+            <p class="section-subtitle">
+                Data Science, Agentic AI, and Engineering projects built for real-world impact.
+            </p>
 
-   <div class="project-tabs">
-      <button class="tab-btn active" onclick="filterProjects('ai-ml', this)">AI / ML</button>
-      <button class="tab-btn" onclick="filterProjects('agentic-ai', this)">Agentic AI</button>
-      <button class="tab-btn" onclick="filterProjects('data-analysis', this)">Data Analysis</button>
-      <button class="tab-btn" onclick="filterProjects('data-engineering', this)">Data Engineering</button>
-   </div>
+            <div class="project-tabs">
+                <button class="tab-btn active" onclick="filterProjects('ai-ml', this)">AI / ML</button>
+                <button class="tab-btn" onclick="filterProjects('agentic-ai', this)">Agentic AI</button>
+                <button class="tab-btn" onclick="filterProjects('data-analysis', this)">Data Analysis</button>
+                <button class="tab-btn" onclick="filterProjects('data-engineering', this)">Data Engineering</button>
+            </div>
 
-   <div class="project-grid">
+            <div class="project-grid">
+                <!-- Autonomous Data-Analyst -->
+                <div class="project-card" data-category="agentic-ai">
+                    <div class="project-accent-bar bar-teal"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">Statistical Analysis</span>
+                        <span class="project-kpi">Lite LLMs</span>
+                    </span>
+                    <h2>Autonomous Data-Analyst</h2>
+                    <p>
+                        Multi-agent AI pipeline (Data Cleaning, EDA, Insight, Report agents) automating end-to-end data
+                        analysis, reducing manual effort by ~70%.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>LLM Agents</span><span>FastAPI</span><span>Streamlit</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/SiddheshCodeMaster/autonomous-data-analyst.git" target="_blank"
+                            >View on GitHub →</a
+                        >
+                        <span>Agentic AI</span>
+                    </div>
+                </div>
 
-      <!-- Autonomous Data-Analyst -->
-      <div class="project-card" data-category="agentic-ai">
-         <div class="project-accent-bar bar-teal"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">Statistical Analysis</span>
-            <span class="project-kpi">Lite LLMs</span>
-         </span>
-         <h2>Autonomous Data-Analyst</h2>
-         <p>Multi-agent AI pipeline (Data Cleaning, EDA, Insight, Report agents) automating end-to-end data analysis, reducing manual effort by ~70%.</p>
-         <div class="project-tech">
-            <span>Python</span><span>LLM Agents</span><span>FastAPI</span><span>Streamlit</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/autonomous-data-analyst.git" target="_blank">View on GitHub →</a>
-            <span>Agentic AI</span>
-         </div>
-      </div>
+                <!-- InfoGuard AI -->
+                <div class="project-card" data-category="ai-ml">
+                    <div class="project-accent-bar bar-teal"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">Real-time Monitoring</span>
+                        <span class="project-kpi">AI Risk Scoring</span>
+                    </span>
+                    <h2>InfoGuard AI</h2>
+                    <p>
+                        AI-powered platform monitoring Wikipedia edits with anomaly detection and real-time risk scoring
+                        pipelines.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>LLM Agents</span><span>FastAPI</span><span>MongoDB</span
+                        ><span>Streamlit</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/SiddheshCodeMaster/InfoGuard-AI" target="_blank"
+                            >View on GitHub →</a
+                        >
+                        <span>AI / ML</span>
+                    </div>
+                </div>
 
-      <!-- InfoGuard AI -->
-      <div class="project-card" data-category="ai-ml">
-         <div class="project-accent-bar bar-teal"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">Real-time Monitoring</span>
-            <span class="project-kpi">AI Risk Scoring</span>
-         </span>
-         <h2>InfoGuard AI</h2>
-         <p>AI-powered platform monitoring Wikipedia edits with anomaly detection and real-time risk scoring pipelines.</p>
-         <div class="project-tech">
-            <span>Python</span><span>LLM Agents</span><span>FastAPI</span><span>MongoDB</span><span>Streamlit</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/InfoGuard-AI" target="_blank">View on GitHub →</a>
-            <span>AI / ML</span>
-         </div>
-      </div>
+                <!-- QueryMind -->
+                <div class="project-card" data-category="data-analysis">
+                    <div class="project-accent-bar bar-sky"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">NL2SQL</span>
+                        <span class="project-kpi">CLI Tool</span>
+                    </span>
+                    <h2>QueryMind</h2>
+                    <p>
+                        Terminal-based AI Data Analyst — natural language interface for dataset exploration combining
+                        rule-based logic and local LLMs.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>LLM Agents</span><span>TUI CLI</span><span>Pandas</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/SiddheshCodeMaster/QueryMind" target="_blank">View on GitHub →</a>
+                        <span>Data Analysis</span>
+                    </div>
+                </div>
 
-      <!-- QueryMind -->
-      <div class="project-card" data-category="data-analysis">
-         <div class="project-accent-bar bar-sky"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">NL2SQL</span>
-            <span class="project-kpi">CLI Tool</span>
-         </span>
-         <h2>QueryMind</h2>
-         <p>Terminal-based AI Data Analyst — natural language interface for dataset exploration combining rule-based logic and local LLMs.</p>
-         <div class="project-tech">
-            <span>Python</span><span>LLM Agents</span><span>TUI CLI</span><span>Pandas</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/QueryMind" target="_blank">View on GitHub →</a>
-            <span>Data Analysis</span>
-         </div>
-      </div>
+                <!-- QwiKart -->
+                <div class="project-card" data-category="data-engineering">
+                    <div class="project-accent-bar bar-emerald"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">Near-100% Fulfillment</span>
+                        <span class="project-kpi">JIT Architecture</span>
+                    </span>
+                    <h2>QwiKart</h2>
+                    <p>
+                        Just-in-time e-commerce platform with API-first architecture ensuring near 100% order
+                        fulfillment efficiency.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Flask</span><span>REST APIs</span><span>MongoDB</span
+                        ><span>Docker</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/SiddheshCodeMaster/Qwikart" target="_blank">View on GitHub →</a>
+                        <span>Data Engineering</span>
+                    </div>
+                </div>
 
-      <!-- QwiKart -->
-      <div class="project-card" data-category="data-engineering">
-         <div class="project-accent-bar bar-emerald"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">Near-100% Fulfillment</span>
-            <span class="project-kpi">JIT Architecture</span>
-         </span>
-         <h2>QwiKart</h2>
-         <p>Just-in-time e-commerce platform with API-first architecture ensuring near 100% order fulfillment efficiency.</p>
-         <div class="project-tech">
-            <span>Python</span><span>Flask</span><span>REST APIs</span><span>MongoDB</span><span>Docker</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/Qwikart" target="_blank">View on GitHub →</a>
-            <span>Data Engineering</span>
-         </div>
-      </div>
+                <!-- AGanTCAM -->
+                <div class="project-card" data-category="ai-ml">
+                    <div class="project-accent-bar bar-indigo"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">Vision Transformers</span>
+                        <span class="project-kpi">Explainable AI</span>
+                    </span>
+                    <h2>AGanTCAM</h2>
+                    <p>
+                        Alzheimer detection using Vision Transformers with Grad-CAM to visualize model attention and
+                        improve explainability.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>PyTorch</span><span>ViT</span><span>Grad-CAM</span>
+                    </div>
+                    <div class="project-footer">
+                        <a
+                            href="https://github.com/SiddheshCodeMaster/Alzheimer_detection_using_Vision_Transformer"
+                            target="_blank"
+                            >View on GitHub →</a
+                        >
+                        <span>AI / ML</span>
+                    </div>
+                </div>
 
-      <!-- AGanTCAM -->
-      <div class="project-card" data-category="ai-ml">
-         <div class="project-accent-bar bar-indigo"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">Vision Transformers</span>
-            <span class="project-kpi">Explainable AI</span>
-         </span>
-         <h2>AGanTCAM</h2>
-         <p>Alzheimer detection using Vision Transformers with Grad-CAM to visualize model attention and improve explainability.</p>
-         <div class="project-tech">
-            <span>Python</span><span>PyTorch</span><span>ViT</span><span>Grad-CAM</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/Alzheimer_detection_using_Vision_Transformer" target="_blank">View on GitHub →</a>
-            <span>AI / ML</span>
-         </div>
-      </div>
+                <!-- Fake News -->
+                <div class="project-card" data-category="ai-ml">
+                    <div class="project-accent-bar bar-rose"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">NLP</span>
+                        <span class="project-kpi">Deep Learning</span>
+                    </span>
+                    <h2>Fake News Classifier</h2>
+                    <p>
+                        Deep learning NLP model classifying fake vs real news articles using large-scale text datasets.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>TensorFlow</span><span>NLP</span><span>Keras</span>
+                    </div>
+                    <div class="project-footer">
+                        <a
+                            href="https://github.com/SiddheshCodeMaster/Kaggle-Fake-News-Classifier-using-Deep-Learning"
+                            target="_blank"
+                            >View on GitHub →</a
+                        >
+                        <span>AI / ML</span>
+                    </div>
+                </div>
 
-      <!-- Fake News -->
-      <div class="project-card" data-category="ai-ml">
-         <div class="project-accent-bar bar-rose"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">NLP</span>
-            <span class="project-kpi">Deep Learning</span>
-         </span>
-         <h2>Fake News Classifier</h2>
-         <p>Deep learning NLP model classifying fake vs real news articles using large-scale text datasets.</p>
-         <div class="project-tech">
-            <span>Python</span><span>TensorFlow</span><span>NLP</span><span>Keras</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/Kaggle-Fake-News-Classifier-using-Deep-Learning" target="_blank">View on GitHub →</a>
-            <span>AI / ML</span>
-         </div>
-      </div>
+                <!-- IMDB Scraper -->
+                <div class="project-card" data-category="data-analysis">
+                    <div class="project-accent-bar bar-orange"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">Web Scraping</span>
+                        <span class="project-kpi">Data Collection</span>
+                    </span>
+                    <h2>IMDB Scraper</h2>
+                    <p>
+                        Python web scraper extracting large-scale movie datasets from IMDB for downstream analysis and
+                        visualization.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>BeautifulSoup</span><span>Requests</span><span>Pandas</span>
+                    </div>
+                    <div class="project-footer">
+                        <a
+                            href="https://github.com/SiddheshCodeMaster/Web-Scrapping-IMDB-Website-Python"
+                            target="_blank"
+                            >View on GitHub →</a
+                        >
+                        <span>Data Analysis</span>
+                    </div>
+                </div>
 
-      <!-- IMDB Scraper -->
-      <div class="project-card" data-category="data-analysis">
-         <div class="project-accent-bar bar-orange"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">Web Scraping</span>
-            <span class="project-kpi">Data Collection</span>
-         </span>
-         <h2>IMDB Scraper</h2>
-         <p>Python web scraper extracting large-scale movie datasets from IMDB for downstream analysis and visualization.</p>
-         <div class="project-tech">
-            <span>Python</span><span>BeautifulSoup</span><span>Requests</span><span>Pandas</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/Web-Scrapping-IMDB-Website-Python" target="_blank">View on GitHub →</a>
-            <span>Data Analysis</span>
-         </div>
-      </div>
+                <!-- Café Sales -->
+                <div class="project-card" data-category="data-analysis">
+                    <div class="project-accent-bar bar-sky"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">Excel Analysis</span>
+                        <span class="project-kpi">Power BI</span>
+                    </span>
+                    <h2>Café Sales Analysis</h2>
+                    <p>
+                        End-to-end cleaning and analysis of a real-world café dataset with ~10,000 transaction records
+                        and Power BI dashboarding.
+                    </p>
+                    <div class="project-tech"><span>Excel</span><span>Power BI</span><span>Kaggle</span></div>
+                    <div class="project-footer">
+                        <a
+                            href="https://github.com/SiddheshCodeMaster/Data-Analysis/tree/2096e01dc47285c20f269ef66065ed0bd87babac/Dirty%20Cafe%20Sales"
+                            target="_blank"
+                            >View on GitHub →</a
+                        >
+                        <span>Data Analysis</span>
+                    </div>
+                </div>
 
-      <!-- Café Sales -->
-      <div class="project-card" data-category="data-analysis">
-         <div class="project-accent-bar bar-sky"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">Excel Analysis</span>
-            <span class="project-kpi">Power BI</span>
-         </span>
-         <h2>Café Sales Analysis</h2>
-         <p>End-to-end cleaning and analysis of a real-world café dataset with ~10,000 transaction records and Power BI dashboarding.</p>
-         <div class="project-tech">
-            <span>Excel</span><span>Power BI</span><span>Kaggle</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/Data-Analysis/tree/2096e01dc47285c20f269ef66065ed0bd87babac/Dirty%20Cafe%20Sales" target="_blank">View on GitHub →</a>
-            <span>Data Analysis</span>
-         </div>
-      </div>
+                <!-- Selenium Scraper -->
+                <div class="project-card" data-category="data-engineering">
+                    <div class="project-accent-bar bar-emerald"></div>
+                    <span class="project-kpis">
+                        <span class="project-kpi">Dynamic Scraping</span>
+                        <span class="project-kpi">Automation</span>
+                    </span>
+                    <h2>Selenium Scraper</h2>
+                    <p>Automated scraping framework for dynamic websites using Selenium-based browser automation.</p>
+                    <div class="project-tech"><span>Python</span><span>Selenium</span><span>Web Drivers</span></div>
+                    <div class="project-footer">
+                        <a href="https://github.com/SiddheshCodeMaster/Web-Scraping-uisng-Selenium" target="_blank"
+                            >View on GitHub →</a
+                        >
+                        <span>Data Engineering</span>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-      <!-- Selenium Scraper -->
-      <div class="project-card" data-category="data-engineering">
-         <div class="project-accent-bar bar-emerald"></div>
-         <span class="project-kpis">
-            <span class="project-kpi">Dynamic Scraping</span>
-            <span class="project-kpi">Automation</span>
-         </span>
-         <h2>Selenium Scraper</h2>
-         <p>Automated scraping framework for dynamic websites using Selenium-based browser automation.</p>
-         <div class="project-tech">
-            <span>Python</span><span>Selenium</span><span>Web Drivers</span>
-         </div>
-         <div class="project-footer">
-            <a href="https://github.com/SiddheshCodeMaster/Web-Scraping-uisng-Selenium" target="_blank">View on GitHub →</a>
-            <span>Data Engineering</span>
-         </div>
-      </div>
+        <div class="divider"></div>
 
-   </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      EXPERIENCE
 ════════════════════════════════════════ -->
-<!-- <div class="section reveal" id="experience" data-animate>
+        <!-- <div class="section reveal" id="experience" data-animate>
    <div class="section-label">Experience</div>
    <h2 class="section-title">Where I've Worked</h2>
    <p class="section-subtitle">From Fortune 500 consulting to high-growth startup analytics.</p>
@@ -506,643 +555,794 @@
    </div>
 </div> -->
 
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      EXPERIENCE:
 ════════════════════════════════════════ -->
-<div class="section reveal" id="experience" data-animate>
-   <div class="section-label">Experience</div>
-   <h2 class="section-title">Where I've Worked</h2>
-   <p class="section-subtitle">From Fortune 500 consulting to high-growth startup analytics.</p>
+        <div class="section reveal" id="experience" data-animate>
+            <div class="section-label">Experience</div>
+            <h2 class="section-title">Where I've Worked</h2>
+            <p class="section-subtitle">From Fortune 500 consulting to high-growth startup analytics.</p>
 
-   <div class="exp-list">
+            <div class="exp-list">
+                <!-- ── 01 Synerpro Solutions LLP── -->
+                <div class="exp-item">
+                    <!-- Collapsed header -->
+                    <div class="exp-item-header">
+                        <span class="exp-num">01</span>
+                        <div class="exp-main-info">
+                            <div class="exp-role-title">Data Analytics Associate</div>
+                            <div class="exp-company-row">
+                                <span class="exp-company-name">Synerpro Solutions LLP</span>
+                                <span class="exp-period-loc">September 2025 – Present &nbsp;·&nbsp; Mumbai, India</span>
+                            </div>
+                        </div>
+                        <div class="exp-tags-mini">
+                            <span class="etag sky">Product Analytics</span>
+                            <span class="etag teal">Energy Sustainability</span>
+                            <span class="etag yel">IT Operations</span>
+                        </div>
+                    </div>
 
-      <!-- ── 01 Synerpro Solutions LLP── -->
-      <div class="exp-item">
-         <!-- Collapsed header -->
-         <div class="exp-item-header">
-            <span class="exp-num">01</span>
-            <div class="exp-main-info">
-               <div class="exp-role-title">Data Analytics Associate</div>
-               <div class="exp-company-row">
-                  <span class="exp-company-name">Synerpro Solutions LLP</span>
-                  <span class="exp-period-loc">September 2025 – Present &nbsp;·&nbsp; Mumbai, India</span>
-               </div>
-            </div>
-            <div class="exp-tags-mini">
-               <span class="etag sky">Product Analytics</span>
-               <span class="etag teal">Energy Sustainability</span>
-               <span class="etag yel">IT Operations</span>
-            </div>
-         </div>
-
-         <!-- Expanded body -->
-         <div class="exp-body">
-            <div class="exp-body-inner">
-               <!-- Logo top-left -->
-               <!-- <div class="exp-body-logo-wrap">
+                    <!-- Expanded body -->
+                    <div class="exp-body">
+                        <div class="exp-body-inner">
+                            <!-- Logo top-left -->
+                            <!-- <div class="exp-body-logo-wrap">
                   <img src="{{ url_for('static', filename='images/synerpro-solutions-logo.png') }}"
                        alt="Synerpro" class="exp-body-logo">
                </div> -->
-               <!-- Bullets -->
-               <ul class="exp-bullets">
-                  <li>Built an analytics dashboard integrating website behavioral data to profile 
-                     and classify traffic by industry, intent, and engagement signals, 
-                     enabling the founding team to systematically shortlist and qualify high-potential clients.</li>
-                  <li>Implemented on-page SEO strategies including keyword structuring, 
-                     meta tag optimization, and performance tuning, improving organic search rankings 
-                     and driving measurable traffic growth from target business segments.</li>
-                  <li>Designed and developed the company website end-to-end using HTML, CSS, and Vanilla JS, and established a LinkedIn and
-                     blog-based content strategy to support early-stage client acquisition.</li>
-               </ul>
-            </div>
-            <!-- Company card — far right -->
-            <div class="exp-company-card">
-               <img src="{{ url_for('static', filename='images/synerpro-solutions-logo.png') }}"
-                    alt="Synerpro" class="exp-card-logo">
-               <div class="exp-card-name">Synerpro Solutions LLP</div>
-               <div class="exp-card-desc">
-                  SYNERPRO SOLUTIONS LLP is specialized in Energy Auditing and Project Management Consulting services, 
-                  aimed at reducing energy expenses and carbon footprints. 
-               </div>
-            </div>
-         </div>
-      </div>
+                            <!-- Bullets -->
+                            <ul class="exp-bullets">
+                                <li>
+                                    Built an analytics dashboard integrating website behavioral data to profile and
+                                    classify traffic by industry, intent, and engagement signals, enabling the founding
+                                    team to systematically shortlist and qualify high-potential clients.
+                                </li>
+                                <li>
+                                    Implemented on-page SEO strategies including keyword structuring, meta tag
+                                    optimization, and performance tuning, improving organic search rankings and driving
+                                    measurable traffic growth from target business segments.
+                                </li>
+                                <li>
+                                    Designed and developed the company website end-to-end using HTML, CSS, and Vanilla
+                                    JS, and established a LinkedIn and blog-based content strategy to support
+                                    early-stage client acquisition.
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Company card — far right -->
+                        <div class="exp-company-card">
+                            <img
+                                src="{{ url_for('static', filename='images/synerpro-solutions-logo.png') }}"
+                                alt="Synerpro"
+                                class="exp-card-logo"
+                            />
+                            <div class="exp-card-name">Synerpro Solutions LLP</div>
+                            <div class="exp-card-desc">
+                                SYNERPRO SOLUTIONS LLP is specialized in Energy Auditing and Project Management
+                                Consulting services, aimed at reducing energy expenses and carbon footprints.
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-      <!-- ── 02 Oracle Financial Services Software Ltd. (OFSS) ── -->
-      <div class="exp-item">
-         <div class="exp-item-header">
-            <span class="exp-num">02</span>
-            <div class="exp-main-info">
-               <div class="exp-role-title">Associate Consultant</div>
-               <div class="exp-company-row">
-                  <span class="exp-company-name">Oracle Financial Services Software Ltd. (OFSS)</span>
-                  <span class="exp-period-loc">July 2023 – August 2025 &nbsp;·&nbsp; Mumbai, India</span>
-               </div>
-            </div>
-            <div class="exp-tags-mini">
-               <span class="etag lav">Fortune 500</span>
-               <span class="etag mint">Oracle DB</span>
-               <span class="etag peach">Oracle WebLogic Server</span>
-            </div>
-         </div>
+                <!-- ── 02 Oracle Financial Services Software Ltd. (OFSS) ── -->
+                <div class="exp-item">
+                    <div class="exp-item-header">
+                        <span class="exp-num">02</span>
+                        <div class="exp-main-info">
+                            <div class="exp-role-title">Associate Consultant</div>
+                            <div class="exp-company-row">
+                                <span class="exp-company-name">Oracle Financial Services Software Ltd. (OFSS)</span>
+                                <span class="exp-period-loc">July 2023 – August 2025 &nbsp;·&nbsp; Mumbai, India</span>
+                            </div>
+                        </div>
+                        <div class="exp-tags-mini">
+                            <span class="etag lav">Fortune 500</span>
+                            <span class="etag mint">Oracle DB</span>
+                            <span class="etag peach">Oracle WebLogic Server</span>
+                        </div>
+                    </div>
 
-         <div class="exp-body">
-            <div class="exp-body-inner">
-               <!-- <div class="exp-body-logo-wrap">
+                    <div class="exp-body">
+                        <div class="exp-body-inner">
+                            <!-- <div class="exp-body-logo-wrap">
                   <img src="{{ url_for('static', filename='images/oracle-financial-services-software-limited-logo.png') }}"
                        alt="Oracle" class="exp-body-logo">
                </div> -->
-               <ul class="exp-bullets">
-                  <li>Consulted on implementation and customisation of Oracle FLEXCUBE for Indian banking clients.</li>
-                  <li>Analyzed 70,000+ daily financial transactions (MT940/MT950/MT942) 
-                     in a Nostro Reconciliation System, improving transaction accuracy by 
-                     25% through root-cause analysis and process optimization.
-                  </li>
-                  <li>Engineered real-time Nostro Reconciliation dashboards for 150 – 200 
-                     internal ops and reconciliation users at HDFC Bank (Corporate), 
-                     implementing core matching logic in PL/SQL on OracleDB and leveraging Apache Kafka and Java Message
-                     Service (JMS) for event streaming, tracking 3,500+ TPS and eliminating manual LOOKUP-based cross-checking of SWIFT
-                     MT942 against SWIFT MT950/MT940 records.
-                  </li>
-                  <li>Collaborated with cross-functional teams to deliver project milestones on time for Tier-1 banks.
-                  </li>
-                  <li>Streamlined data flow between legacy SOAP systems and RESTful services, reducing data integration turnaround time by
-                  40% and improving cross-system data consistency for downstream reporting.
-               </li>
-               </ul>
-            </div>
-            <div class="exp-company-card">
-               <img src="{{ url_for('static', filename='images/oracle-financial-services-software-limited-logo.png') }}"
-                    alt="Oracle" class="exp-card-logo">
-               <div class="exp-card-name">Oracle Financial Services Software</div>
-               <div class="exp-card-desc">Fortune 500 enterprise software leader providing financial services technology to top global banks and institutions worldwide.</div>
-            </div>
-         </div>
-      </div>
+                            <ul class="exp-bullets">
+                                <li>
+                                    Consulted on implementation and customisation of Oracle FLEXCUBE for Indian banking
+                                    clients.
+                                </li>
+                                <li>
+                                    Analyzed 70,000+ daily financial transactions (MT940/MT950/MT942) in a Nostro
+                                    Reconciliation System, improving transaction accuracy by 25% through root-cause
+                                    analysis and process optimization.
+                                </li>
+                                <li>
+                                    Engineered real-time Nostro Reconciliation dashboards for 150 – 200 internal ops and
+                                    reconciliation users at HDFC Bank (Corporate), implementing core matching logic in
+                                    PL/SQL on OracleDB and leveraging Apache Kafka and Java Message Service (JMS) for
+                                    event streaming, tracking 3,500+ TPS and eliminating manual LOOKUP-based
+                                    cross-checking of SWIFT MT942 against SWIFT MT950/MT940 records.
+                                </li>
+                                <li>
+                                    Collaborated with cross-functional teams to deliver project milestones on time for
+                                    Tier-1 banks.
+                                </li>
+                                <li>
+                                    Streamlined data flow between legacy SOAP systems and RESTful services, reducing
+                                    data integration turnaround time by 40% and improving cross-system data consistency
+                                    for downstream reporting.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="exp-company-card">
+                            <img
+                                src="{{ url_for('static', filename='images/oracle-financial-services-software-limited-logo.png') }}"
+                                alt="Oracle"
+                                class="exp-card-logo"
+                            />
+                            <div class="exp-card-name">Oracle Financial Services Software</div>
+                            <div class="exp-card-desc">
+                                Fortune 500 enterprise software leader providing financial services technology to top
+                                global banks and institutions worldwide.
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-      <!-- ── 03 EasyEcom Pvt. Ltd. ── -->
-      <div class="exp-item">
-         <div class="exp-item-header">
-            <span class="exp-num">03</span>
-            <div class="exp-main-info">
-               <div class="exp-role-title">Business Analyst Intern</div>
-               <div class="exp-company-row">
-                  <span class="exp-company-name">EASYECOM Pvt. Ltd.</span>
-                  <span class="exp-period-loc">January 2024 – June 2024 &nbsp;·&nbsp; Bengaluru, India</span>
-               </div>
-            </div>
-            <div class="exp-tags-mini">
-               <span class="etag sky">SaaS</span>
-               <span class="etag teal">Google Looker Studio</span>
-               <span class="etag yel">E-commerce</span>
-            </div>
-         </div>
+                <!-- ── 03 EasyEcom Pvt. Ltd. ── -->
+                <div class="exp-item">
+                    <div class="exp-item-header">
+                        <span class="exp-num">03</span>
+                        <div class="exp-main-info">
+                            <div class="exp-role-title">Business Analyst Intern</div>
+                            <div class="exp-company-row">
+                                <span class="exp-company-name">EASYECOM Pvt. Ltd.</span>
+                                <span class="exp-period-loc"
+                                    >January 2024 – June 2024 &nbsp;·&nbsp; Bengaluru, India</span
+                                >
+                            </div>
+                        </div>
+                        <div class="exp-tags-mini">
+                            <span class="etag sky">SaaS</span>
+                            <span class="etag teal">Google Looker Studio</span>
+                            <span class="etag yel">E-commerce</span>
+                        </div>
+                    </div>
 
-         <div class="exp-body">
-            <div class="exp-body-inner">
-               <!-- <div class="exp-body-logo-wrap">
+                    <div class="exp-body">
+                        <div class="exp-body-inner">
+                            <!-- <div class="exp-body-logo-wrap">
                   <img src="{{ url_for('static', filename='images/easyecom-logo.png') }}"
                        alt="EasyEcom" class="exp-body-logo">
                </div> -->
-               <ul class="exp-bullets">
-                  <li>Optimized SQL queries and automated ETL pipelines in a high-volume e-commerce environment, cutting manual data
-                        processing time by 30% and improving reporting accuracy for business-critical dashboards.</li>
-                  <li>Built automated data-fetching workflows using Google Apps Script, reducing dashboard refresh time by 40% and enabling
-                     daily real-time reporting for supply chain and growth teams.</li>
-                  <li>Instrumented end-to-end user behavior tracking via Amplitude for D2C clients including Meesho, Flipkart, and ManMatters,
-                  translating funnel and retention data into product decisions that shaped feature prioritization.</li>
-                  <li>Analysed order management and fulfilment data to surface business insights for product and ops teams.</li>
-               </ul>
-            </div>
-            <div class="exp-company-card">
-               <img src="{{ url_for('static', filename='images/easyecom-logo.png') }}"
-                    alt="EasyEcom" class="exp-card-logo">
-               <div class="exp-card-name">EASYECOM Pvt. Ltd.</div>
-               <div class="exp-card-desc">Manage inventory, orders, warehousing and reconciliation across all channels with greater efficiency, reduced manual effort and complete visibility.</div>
-            </div>
-         </div>
-      </div>
+                            <ul class="exp-bullets">
+                                <li>
+                                    Optimized SQL queries and automated ETL pipelines in a high-volume e-commerce
+                                    environment, cutting manual data processing time by 30% and improving reporting
+                                    accuracy for business-critical dashboards.
+                                </li>
+                                <li>
+                                    Built automated data-fetching workflows using Google Apps Script, reducing dashboard
+                                    refresh time by 40% and enabling daily real-time reporting for supply chain and
+                                    growth teams.
+                                </li>
+                                <li>
+                                    Instrumented end-to-end user behavior tracking via Amplitude for D2C clients
+                                    including Meesho, Flipkart, and ManMatters, translating funnel and retention data
+                                    into product decisions that shaped feature prioritization.
+                                </li>
+                                <li>
+                                    Analysed order management and fulfilment data to surface business insights for
+                                    product and ops teams.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="exp-company-card">
+                            <img
+                                src="{{ url_for('static', filename='images/easyecom-logo.png') }}"
+                                alt="EasyEcom"
+                                class="exp-card-logo"
+                            />
+                            <div class="exp-card-name">EASYECOM Pvt. Ltd.</div>
+                            <div class="exp-card-desc">
+                                Manage inventory, orders, warehousing and reconciliation across all channels with
+                                greater efficiency, reduced manual effort and complete visibility.
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-      <!-- ── 04 Genefied ── -->
-      <div class="exp-item">
-         <div class="exp-item-header">
-            <span class="exp-num">04</span>
-            <div class="exp-main-info">
-               <div class="exp-role-title">Data Analyst Intern</div>
-               <div class="exp-company-row">
-                  <span class="exp-company-name">Genefied AI</span>
-                  <span class="exp-period-loc">May 2022 – July 2022 &nbsp;·&nbsp; Gurugram, India</span>
-               </div>
-            </div>
-            <div class="exp-tags-mini">
-               <span class="etag lav">Power BI</span>
-               <span class="etag mint">AI / ML</span>
-               <span class="etag yel">Customer Behaviour Analytics</span>
-            </div>
-         </div>
+                <!-- ── 04 Genefied ── -->
+                <div class="exp-item">
+                    <div class="exp-item-header">
+                        <span class="exp-num">04</span>
+                        <div class="exp-main-info">
+                            <div class="exp-role-title">Data Analyst Intern</div>
+                            <div class="exp-company-row">
+                                <span class="exp-company-name">Genefied AI</span>
+                                <span class="exp-period-loc">May 2022 – July 2022 &nbsp;·&nbsp; Gurugram, India</span>
+                            </div>
+                        </div>
+                        <div class="exp-tags-mini">
+                            <span class="etag lav">Power BI</span>
+                            <span class="etag mint">AI / ML</span>
+                            <span class="etag yel">Customer Behaviour Analytics</span>
+                        </div>
+                    </div>
 
-         <div class="exp-body">
-            <div class="exp-body-inner">
-               <!-- <div class="exp-body-logo-wrap">
+                    <div class="exp-body">
+                        <div class="exp-body-inner">
+                            <!-- <div class="exp-body-logo-wrap">
                   <img src="{{ url_for('static', filename='images/genefied_logo.png') }}"
                        alt="Genefied" class="exp-body-logo">
                </div> -->
-               <ul class="exp-bullets">
-                  <li> Engineered interactive Power BI and Google Analytics dashboards to replace manual Excel-based reporting
-                  workflows for clients, consolidating fragmented data sources into a single view and enabling faster, self-serve
-                  decision-making.</li>
-                  <li>Delivered data-driven analytical insights to high-profile clients including BookMyShow and KEI Industries through
-                  structured presentations, directly influencing strategic decisions and resulting in measurable shifts in client
-                  engagement approach.</li>
-                  <li>Collaborated directly with the Founder on R&D of a proprietary anti-counterfeiting data architecture, contributing
-                  to the design of a novel QR code encoding system engineered to be cryptographically difficult to replicate, forming
-                  the technical backbone of the company's 
-                  product authenticity platform.</li>
-               </ul>
-            </div>
-            <div class="exp-company-card">
-               <img src="{{ url_for('static', filename='images/genefied_secondary_logo.png') }}"
-                    alt="Genefied" class="exp-card-logo">
-               <div class="exp-card-name">Genefied AI</div>
-               <div class="exp-card-desc">AI-driven loyalty and channel engagement startup helping top brands track and optimise distributor and retailer behaviour.</div>
-            </div>
-         </div>
-      </div>
+                            <ul class="exp-bullets">
+                                <li>
+                                    Engineered interactive Power BI and Google Analytics dashboards to replace manual
+                                    Excel-based reporting workflows for clients, consolidating fragmented data sources
+                                    into a single view and enabling faster, self-serve decision-making.
+                                </li>
+                                <li>
+                                    Delivered data-driven analytical insights to high-profile clients including
+                                    BookMyShow and KEI Industries through structured presentations, directly influencing
+                                    strategic decisions and resulting in measurable shifts in client engagement
+                                    approach.
+                                </li>
+                                <li>
+                                    Collaborated directly with the Founder on R&D of a proprietary anti-counterfeiting
+                                    data architecture, contributing to the design of a novel QR code encoding system
+                                    engineered to be cryptographically difficult to replicate, forming the technical
+                                    backbone of the company's product authenticity platform.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="exp-company-card">
+                            <img
+                                src="{{ url_for('static', filename='images/genefied_secondary_logo.png') }}"
+                                alt="Genefied"
+                                class="exp-card-logo"
+                            />
+                            <div class="exp-card-name">Genefied AI</div>
+                            <div class="exp-card-desc">
+                                AI-driven loyalty and channel engagement startup helping top brands track and optimise
+                                distributor and retailer behaviour.
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-      <!-- ── 05 The Akshaya Patra Foundation Ltd. ── -->
-      <div class="exp-item">
-         <div class="exp-item-header">
-            <span class="exp-num">05</span>
-            <div class="exp-main-info">
-               <div class="exp-role-title">Student Intern (Product Analysis)</div>
-               <div class="exp-company-row">
-                  <span class="exp-company-name">The Akshaya Patra Foundation</span>
-                  <span class="exp-period-loc">August 2021 – November 2022 &nbsp;·&nbsp; Pune, India</span>
-               </div>
-            </div>
-            <div class="exp-tags-mini">
-               <span class="etag lav">Tableau</span>
-               <span class="etag teal">Figma</span>
-               <span class="etag peach">REST APIs</span>
-               <span class="etag yel">NGO - India</span>
-            </div>
-         </div>
+                <!-- ── 05 The Akshaya Patra Foundation Ltd. ── -->
+                <div class="exp-item">
+                    <div class="exp-item-header">
+                        <span class="exp-num">05</span>
+                        <div class="exp-main-info">
+                            <div class="exp-role-title">Student Intern (Product Analysis)</div>
+                            <div class="exp-company-row">
+                                <span class="exp-company-name">The Akshaya Patra Foundation</span>
+                                <span class="exp-period-loc"
+                                    >August 2021 – November 2022 &nbsp;·&nbsp; Pune, India</span
+                                >
+                            </div>
+                        </div>
+                        <div class="exp-tags-mini">
+                            <span class="etag lav">Tableau</span>
+                            <span class="etag teal">Figma</span>
+                            <span class="etag peach">REST APIs</span>
+                            <span class="etag yel">NGO - India</span>
+                        </div>
+                    </div>
 
-         <div class="exp-body">
-            <div class="exp-body-inner">
-               <!-- <div class="exp-body-logo-wrap">
+                    <div class="exp-body">
+                        <div class="exp-body-inner">
+                            <!-- <div class="exp-body-logo-wrap">
                   <img src="{{ url_for('static', filename='images/the-akshaya-patra-foundation-logo.png') }}"
                        alt="DataPipeline" class="exp-body-logo">
                </div> -->
-               <ul class="exp-bullets">
-                  <li>Built and created a Figma Framework for The Akshaya Patra Foundation, which would have been useful in reducing the cost spent on the Third-Party Organizations that are maintaining the data and 
-                     records on day-to-day activities of The Akshaya Patra Foundation's efficient transport system.</li>
-                  <li>Worked on backend data processing modules, improving data flow reliability across the system.</li>
-               </ul>
+                            <ul class="exp-bullets">
+                                <li>
+                                    Built and created a Figma Framework for The Akshaya Patra Foundation, which would
+                                    have been useful in reducing the cost spent on the Third-Party Organizations that
+                                    are maintaining the data and records on day-to-day activities of The Akshaya Patra
+                                    Foundation's efficient transport system.
+                                </li>
+                                <li>
+                                    Worked on backend data processing modules, improving data flow reliability across
+                                    the system.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="exp-company-card">
+                            <img
+                                src="{{ url_for('static', filename='images/the-akshaya-patra-foundation-logo.png') }}"
+                                alt="DataPipeline"
+                                class="exp-card-logo"
+                            />
+                            <div class="exp-card-name">The Akshaya Patra Foundation (NGO - India)</div>
+                            <div class="exp-card-desc">
+                                Data infrastructure startup building scalable backend pipelines and API-first data
+                                products for analytics-driven businesses.
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="exp-company-card">
-               <img src="{{ url_for('static', filename='images/the-akshaya-patra-foundation-logo.png') }}"
-                    alt="DataPipeline" class="exp-card-logo">
-               <div class="exp-card-name">The Akshaya Patra Foundation (NGO - India)</div>
-               <div class="exp-card-desc">Data infrastructure startup building scalable backend pipelines and API-first data products for analytics-driven businesses.</div>
-            </div>
-         </div>
-      </div>
+            <!-- /exp-list -->
+        </div>
 
-   </div><!-- /exp-list -->
-</div>
+        <div class="divider"></div>
 
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      EDUCATION
 ════════════════════════════════════════ -->
-<div class="section reveal" id="education" data-animate>
-   <div class="section-label">Education</div>
-   <h2 class="section-title">Academic Journey</h2>
-   <p class="section-subtitle">Strong academic background in information management, data science, 
-      and computer engineering, which will span across two countries.</p>
-
-   <div class="edu-grid">
-
-      <div class="education-card">
-         <div class="education-top">
-            <img src="{{ url_for('static', filename='images/university_of_illinois_urbana_champaign_logo.png') }}"
-                 alt="UIUC" class="edu-logo">
-            <div>
-               <h2>Master of Science in Information Management (MSIM)</h2>
-               <p class="edu-school">University of Illinois, Urbana-Champaign</p>
-            </div>
-         </div>
-         <div class="edu-meta">
-            <span><i class="fa-solid fa-calendar"></i> Fall 2026 (August, 2026) – Expected</span>
-            <span><i class="fa-solid fa-location-dot"></i> Champaign, IL, USA</span>
-         </div>
-         <div class="edu-gpa">Specialization: Data Science, Knowledge Management & Information Consulting</div>
-         <div class="edu-section">
-            <strong>Focus Areas</strong>
-            <p>Machine Learning Systems · Data Engineering · Distributed Computing · Large Scale Data Analytics</p>
-         </div>
-      </div>
-
-      <div class="education-card">
-         <div class="education-top">
-            <img src="{{ url_for('static', filename='images/symbiosis_logo.png') }}"
-                 alt="SIT" class="edu-logo">
-            <div>
-               <h2>B.Tech in Computer Science & Engineering</h2>
-               <p class="edu-school">Symbiosis Institute of Technology, Pune</p>
-            </div>
-         </div>
-         <div class="edu-meta">
-            <span><i class="fa-solid fa-calendar"></i> March 2019 – July 2023</span>
-            <span><i class="fa-solid fa-location-dot"></i> Pune, India</span>
-         </div>
-         <div class="edu-gpa">Honors in Data Science</div>
-         <div class="edu-gpa">🌟 GPA 7.93 / 10</div>
-         <div class="edu-section">
-            <strong>Focus Areas</strong>
-            <p>Machine Learning · Data Mining · Database Systems · AI · Business Intelligence</p>
-         </div>
-         <div class="edu-section">
-            <strong>Achievements</strong>
-            <p>
-               <li>Graduated with Honors in Data Science</li>
-               <li>Published technical blogs on AI pipelines and production monitoring</li>
-               <li><b>SIT Prota 2021</b> — CS A · Silver Medal, Goalkeeper of the Tournament ⚽</li>
-               <li><b>SIT Pre-Prota 2021</b> — CS A · Gold Medal ⚽</li>
+        <div class="section reveal" id="education" data-animate>
+            <div class="section-label">Education</div>
+            <h2 class="section-title">Academic Journey</h2>
+            <p class="section-subtitle">
+                Strong academic background in information management, data science, and computer engineering, which will
+                span across two countries.
             </p>
-         </div>
-      </div>
 
-   </div>
-</div>
+            <div class="edu-grid">
+                <div class="education-card">
+                    <div class="education-top">
+                        <img
+                            src="{{ url_for('static', filename='images/university_of_illinois_urbana_champaign_logo.png') }}"
+                            alt="UIUC"
+                            class="edu-logo"
+                        />
+                        <div>
+                            <h2>Master of Science in Information Management (MSIM)</h2>
+                            <p class="edu-school">University of Illinois, Urbana-Champaign</p>
+                        </div>
+                    </div>
+                    <div class="edu-meta">
+                        <span><i class="fa-solid fa-calendar"></i> Fall 2026 (August, 2026) – Expected</span>
+                        <span><i class="fa-solid fa-location-dot"></i> Champaign, IL, USA</span>
+                    </div>
+                    <div class="edu-gpa">
+                        Specialization: Data Science, Knowledge Management & Information Consulting
+                    </div>
+                    <div class="edu-section">
+                        <strong>Focus Areas</strong>
+                        <p>
+                            Machine Learning Systems · Data Engineering · Distributed Computing · Large Scale Data
+                            Analytics
+                        </p>
+                    </div>
+                </div>
 
-<div class="divider"></div>
+                <div class="education-card">
+                    <div class="education-top">
+                        <img
+                            src="{{ url_for('static', filename='images/symbiosis_logo.png') }}"
+                            alt="SIT"
+                            class="edu-logo"
+                        />
+                        <div>
+                            <h2>B.Tech in Computer Science & Engineering</h2>
+                            <p class="edu-school">Symbiosis Institute of Technology, Pune</p>
+                        </div>
+                    </div>
+                    <div class="edu-meta">
+                        <span><i class="fa-solid fa-calendar"></i> March 2019 – July 2023</span>
+                        <span><i class="fa-solid fa-location-dot"></i> Pune, India</span>
+                    </div>
+                    <div class="edu-gpa">Honors in Data Science</div>
+                    <div class="edu-gpa">🌟 GPA 7.93 / 10</div>
+                    <div class="edu-section">
+                        <strong>Focus Areas</strong>
+                        <p>Machine Learning · Data Mining · Database Systems · AI · Business Intelligence</p>
+                    </div>
+                    <div class="edu-section">
+                        <strong>Achievements</strong>
+                        <p>
+                            <li>Graduated with Honors in Data Science</li>
+                            <li>Published technical blogs on AI pipelines and production monitoring</li>
+                            <li><b>SIT Prota 2021</b> — CS A · Silver Medal, Goalkeeper of the Tournament ⚽</li>
+                            <li><b>SIT Pre-Prota 2021</b> — CS A · Gold Medal ⚽</li>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<!-- ═══════════════════════════════════════
+        <div class="divider"></div>
+
+        <!-- ═══════════════════════════════════════
      BLOGS & ACTIVITIES
 ════════════════════════════════════════ -->
-<div class="section reveal" id="blogs" data-animate>
-   <div class="section-label">Writing</div>
-   <h2 class="section-title">Blogs & Activities</h2>
-   <p class="section-subtitle">Sharing what I learn — practical data science, systems design, and real-world engineering.</p>
+        <div class="section reveal" id="blogs" data-animate>
+            <div class="section-label">Writing</div>
+            <h2 class="section-title">Blogs & Activities</h2>
+            <p class="section-subtitle">
+                Sharing what I learn — practical data science, systems design, and real-world engineering.
+            </p>
 
-   <div class="blog-profile-grid">
+            <div class="blog-profile-grid">
+                <div class="blog-profile-card">
+                    <div class="blog-platform">Medium</div>
+                    <h2>Data Science & Analytics Stories</h2>
+                    <p class="blog-profile-desc">
+                        Writing about Machine Learning, real-world analytics, production-ready systems, and practical
+                        insights from the field.
+                    </p>
+                    <a href="https://medium.com/@siddhesh.codemaster.github" target="_blank" class="blog-profile-link">
+                        Visit Medium →
+                    </a>
+                </div>
 
-      <div class="blog-profile-card">
-         <div class="blog-platform">Medium</div>
-         <h2>Data Science & Analytics Stories</h2>
-         <p class="blog-profile-desc">Writing about Machine Learning, real-world analytics, production-ready systems, and practical insights from the field.</p>
-         <a href="https://medium.com/@siddhesh.codemaster.github" target="_blank" class="blog-profile-link">
-            Visit Medium →
-         </a>
-      </div>
+                <div class="blog-profile-card">
+                    <div class="blog-platform">Dev.to</div>
+                    <h2>Backend & System Design</h2>
+                    <p class="blog-profile-desc">
+                        Hands-on experiences in backend development, system design, and building scalable data-driven
+                        applications from scratch.
+                    </p>
+                    <a href="https://dev.to/siddheshcodemaster" target="_blank" class="blog-profile-link">
+                        Visit Dev.to →
+                    </a>
+                </div>
+            </div>
+        </div>
 
-      <div class="blog-profile-card">
-         <div class="blog-platform">Dev.to</div>
-         <h2>Backend & System Design</h2>
-         <p class="blog-profile-desc">Hands-on experiences in backend development, system design, and building scalable data-driven applications from scratch.</p>
-         <a href="https://dev.to/siddheshcodemaster" target="_blank" class="blog-profile-link">
-            Visit Dev.to →
-         </a>
-      </div>
+        <div class="divider"></div>
 
-   </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      RECOMMENDATIONS
 ════════════════════════════════════════ -->
-<div class="section reveal" id="testimonials" data-animate>
-   <div class="section-label">Social Proof</div>
-   <h2 class="section-title">What Colleagues Say</h2>
+        <div class="section reveal" id="testimonials" data-animate>
+            <div class="section-label">Social Proof</div>
+            <h2 class="section-title">What Colleagues Say</h2>
 
-   <div class="testimonial-wrapper">
+            <div class="testimonial-wrapper">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote-mark">"</div>
+                    <div class="testimonial-content">
+                        Siddhesh is a tremendous data-savvy individual who's confident about providing solutions and
+                        workarounds. Working with him has always been fun — his curiosity to learn in-depth about
+                        products and research in tech stack was very helpful to the team. He was a valuable asset. All
+                        the best!
+                    </div>
+                    <div class="testimonial-left">
+                        <img
+                            src="{{ url_for('static', filename='images/Harsh_Gupta_photo.png') }}"
+                            alt="Harsh Gupta"
+                            class="testimonial-img"
+                        />
+                        <div class="testimonial-author-info">
+                            <strong>Harsh Gupta</strong>
+                            <span>Senior IT Business Analyst<br />Forever New Clothing</span>
+                        </div>
+                    </div>
+                </div>
 
-      <div class="testimonial-card">
-         <div class="testimonial-quote-mark">"</div>
-         <div class="testimonial-content">
-            Siddhesh is a tremendous data-savvy individual who's confident about providing
-            solutions and workarounds. Working with him has always been fun — his curiosity
-            to learn in-depth about products and research in tech stack was very helpful to
-            the team. He was a valuable asset. All the best!
-         </div>
-         <div class="testimonial-left">
-            <img src="{{ url_for('static', filename='images/Harsh_Gupta_photo.png') }}"
-                 alt="Harsh Gupta" class="testimonial-img">
-            <div class="testimonial-author-info">
-               <strong>Harsh Gupta</strong>
-               <span>Senior IT Business Analyst<br>Forever New Clothing</span>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote-mark">"</div>
+                    <div class="testimonial-content">
+                        Siddhesh impressed us with his ability to quickly turn complex data into clear insights. What I
+                        admired most was his curiosity and ownership — he never limited himself to assigned tasks but
+                        suggested improvements and fresh ideas. For an intern, that level of maturity and passion is
+                        rare.
+                    </div>
+                    <div class="testimonial-left">
+                        <img
+                            src="{{ url_for('static', filename='images/Ayush_jhawar_photo.png') }}"
+                            alt="Ayush Jhawar"
+                            class="testimonial-img"
+                        />
+                        <div class="testimonial-author-info">
+                            <strong>Ayush Jhawar</strong>
+                            <span>Founder<br />Genefied AI</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-         </div>
-      </div>
+        </div>
 
-      <div class="testimonial-card">
-         <div class="testimonial-quote-mark">"</div>
-         <div class="testimonial-content">
-            Siddhesh impressed us with his ability to quickly turn complex data into clear
-            insights. What I admired most was his curiosity and ownership — he never limited
-            himself to assigned tasks but suggested improvements and fresh ideas. For an
-            intern, that level of maturity and passion is rare.
-         </div>
-         <div class="testimonial-left">
-            <img src="{{ url_for('static', filename='images/Ayush_jhawar_photo.png') }}"
-                 alt="Ayush Jhawar" class="testimonial-img">
-            <div class="testimonial-author-info">
-               <strong>Ayush Jhawar</strong>
-               <span>Founder<br>Genefied AI</span>
-            </div>
-         </div>
-      </div>
+        <div class="divider"></div>
 
-   </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      CERTIFICATIONS & VOLUNTEERING
 ════════════════════════════════════════ -->
-<div class="section reveal" id="volunteering" data-animate>
-   <div class="section-label">Credentials</div>
-   <h2 class="section-title">Certifications &<br>Volunteering</h2>
+        <div class="section reveal" id="volunteering" data-animate>
+            <div class="section-label">Credentials</div>
+            <h2 class="section-title">Certifications &<br />Volunteering</h2>
 
-   <div class="vol-cert-grid">
+            <div class="vol-cert-grid">
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/anthropic_logo.png') }}"
+                        alt="JHU"
+                        class="issuer-logo"
+                    />
+                    <h3>Introduction to Model Context Protocol (MCP)</h3>
+                    <div class="cert-meta">Anthropic Education · June 2026</div>
+                    <p>
+                        A comprehensive coverage of the Model Context Protocol (MCP), focusing on building both MCP
+                        servers and clients using the Python SDK.
+                    </p>
+                    <a href="https://verify.skilljar.com/c/4c3722xsds4s" target="_blank">View Credential ↗</a>
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/anthropic_logo.png') }}"
-              alt="JHU" class="issuer-logo">
-         <h3>Introduction to Model Context Protocol (MCP)</h3>
-         <div class="cert-meta">Anthropic Education · June 2026</div>
-         <p>A comprehensive coverage of the Model Context Protocol (MCP), focusing on building both MCP servers and clients using the Python SDK.</p>
-         <a href="https://verify.skilljar.com/c/4c3722xsds4s" target="_blank">View Credential ↗</a>
-      </div>   
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/anthropic_logo.png') }}"
+                        alt="JHU"
+                        class="issuer-logo"
+                    />
+                    <h3>AI Fluency: Framework & Foundations</h3>
+                    <div class="cert-meta">Anthropic Education · June 2026</div>
+                    <p>
+                        This AI fluency course that teaches practical skills for effective, efficient, ethical, and safe
+                        AI interaction.
+                    </p>
+                    <a href="https://verify.skilljar.com/c/qi4u9x86u9ef" target="_blank">View Credential ↗</a>
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/anthropic_logo.png') }}"
-              alt="JHU" class="issuer-logo">
-         <h3>AI Fluency: Framework & Foundations</h3>
-         <div class="cert-meta">Anthropic Education · June 2026</div>
-         <p>This AI fluency course that teaches practical skills for effective, efficient, ethical, and safe AI interaction.</p>
-         <a href="https://verify.skilljar.com/c/qi4u9x86u9ef" target="_blank">View Credential ↗</a>
-      </div>      
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/anthropic_logo.png') }}"
+                        alt="JHU"
+                        class="issuer-logo"
+                    />
+                    <h3>Claude 101</h3>
+                    <div class="cert-meta">Anthropic Education · June 2026</div>
+                    <p>
+                        Principles and Designing concepts that drive CLAUDE. Claude's Core capabilities and how it
+                        differs from a simple chatbot.
+                    </p>
+                    <a href="https://verify.skilljar.com/c/4t2uhqhpckpxE" target="_blank">View Credential ↗</a>
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/anthropic_logo.png') }}"
-              alt="JHU" class="issuer-logo">
-         <h3>Claude 101</h3>
-         <div class="cert-meta">Anthropic Education · June 2026</div>
-         <p>Principles and Designing concepts that drive CLAUDE. Claude's Core capabilities and how it differs from a simple chatbot.</p>
-         <a href="https://verify.skilljar.com/c/4t2uhqhpckpxE" target="_blank">View Credential ↗</a>
-      </div>  
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/columbia_university_logo.png') }}"
+                        alt="JHU"
+                        class="issuer-logo"
+                    />
+                    <h3>Machine Learning I</h3>
+                    <div class="cert-meta">Columbia University (Via Columbia +)· May 2026</div>
+                    <p>
+                        Linear Regression and Classification, Clustering and Dimensionality Reduction, Mathematical
+                        Foundations of Machine Learning Data Analysis and Manipulation
+                    </p>
+                    <a
+                        href="https://badges.plus.columbia.edu/4d42f866-1bfa-4ee8-8079-b69e20bf8d9c#acc.OtHFSP4E"
+                        target="_blank"
+                        >View Credential ↗</a
+                    >
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/columbia_university_logo.png') }}"
-              alt="JHU" class="issuer-logo">
-         <h3>Machine Learning I</h3>
-         <div class="cert-meta">Columbia University (Via Columbia +)· May 2026</div>
-         <p>Linear Regression and Classification, Clustering and Dimensionality Reduction, Mathematical Foundations of Machine Learning
-Data Analysis and Manipulation</p>
-         <a href="https://badges.plus.columbia.edu/4d42f866-1bfa-4ee8-8079-b69e20bf8d9c#acc.OtHFSP4E" target="_blank">View Credential ↗</a>
-      </div>
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/oracle-volunteering.png') }}"
+                        alt="Oracle"
+                        class="issuer-logo"
+                    />
+                    <h3>Oracle Volunteering (OV)</h3>
+                    <div class="cert-meta">Oracle · Community Initiative</div>
+                    <p>
+                        Blood donation camp with Hiranandani Hospital, physics learning aids for SSC students, and a
+                        beach cleanup removing 350+ kg of plastic.
+                    </p>
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/oracle-volunteering.png') }}"
-              alt="Oracle" class="issuer-logo">
-         <h3>Oracle Volunteering (OV)</h3>
-         <div class="cert-meta">Oracle · Community Initiative</div>
-         <p>Blood donation camp with Hiranandani Hospital, physics learning aids for SSC students, and a beach cleanup removing 350+ kg of plastic.</p>
-      </div>
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/football-logo.png') }}"
+                        alt="Football"
+                        class="issuer-logo"
+                    />
+                    <h3>Football Training for Society Kids</h3>
+                    <div class="cert-meta">Community Initiative · Ongoing</div>
+                    <p>
+                        Initiated and lead weekly football sessions for children — nurturing skills, teamwork, and love
+                        for the sport.
+                    </p>
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/football-logo.png') }}"
-              alt="Football" class="issuer-logo">
-         <h3>Football Training for Society Kids</h3>
-         <div class="cert-meta">Community Initiative · Ongoing</div>
-         <p>Initiated and lead weekly football sessions for children — nurturing skills, teamwork, and love for the sport.</p>
-      </div>
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/alison-learning-logo.png') }}"
+                        alt="Alison"
+                        class="issuer-logo"
+                    />
+                    <h3>Diploma in Community Development</h3>
+                    <div class="cert-meta">Alison · September 2021</div>
+                    <p>
+                        Core values, practices in community development. Community health, inclusive participation, and
+                        sustainable change.
+                    </p>
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/alison-learning-logo.png') }}"
-              alt="Alison" class="issuer-logo">
-         <h3>Diploma in Community Development</h3>
-         <div class="cert-meta">Alison · September 2021</div>
-         <p>Core values, practices in community development. Community health, inclusive participation, and sustainable change.</p>
-      </div>
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/john-hopkins-university-logo.png') }}"
+                        alt="JHU"
+                        class="issuer-logo"
+                    />
+                    <h3>The Data Scientist Toolbox</h3>
+                    <div class="cert-meta">Johns Hopkins University · April 2024</div>
+                    <p>SQL, R, dashboarding, data cleaning, and business communication via data.</p>
+                    <a href="https://coursera.org/share/7fe9fccfa87ae548ea8380f01ae53021" target="_blank"
+                        >View Credential ↗</a
+                    >
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/john-hopkins-university-logo.png') }}"
-              alt="JHU" class="issuer-logo">
-         <h3>The Data Scientist Toolbox</h3>
-         <div class="cert-meta">Johns Hopkins University · April 2024</div>
-         <p>SQL, R, dashboarding, data cleaning, and business communication via data.</p>
-         <a href="https://coursera.org/share/7fe9fccfa87ae548ea8380f01ae53021" target="_blank">View Credential ↗</a>
-      </div>
+                <div class="vol-cert-card">
+                    <img src="{{ url_for('static', filename='images/IBM-logo.png') }}" alt="IBM" class="issuer-logo" />
+                    <h3>Python for Data Science & AI</h3>
+                    <div class="cert-meta">IBM · April 2021</div>
+                    <p>
+                        Hands-on Python covering NumPy, Pandas, APIs, and web scraping. Built real-world projects in
+                        Jupyter Notebooks.
+                    </p>
+                    <a href="https://www.credly.com/badges/1d029240-3d11-43e5-9f01-1525b98a34ad" target="_blank"
+                        >View Credential ↗</a
+                    >
+                </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/IBM-logo.png') }}"
-              alt="IBM" class="issuer-logo">
-         <h3>Python for Data Science & AI</h3>
-         <div class="cert-meta">IBM · April 2021</div>
-         <p>Hands-on Python covering NumPy, Pandas, APIs, and web scraping. Built real-world projects in Jupyter Notebooks.</p>
-         <a href="https://www.credly.com/badges/1d029240-3d11-43e5-9f01-1525b98a34ad" target="_blank">View Credential ↗</a>
-      </div>
+                <div class="vol-cert-card">
+                    <img
+                        src="{{ url_for('static', filename='images/university-of-michigan-logo.png') }}"
+                        alt="U of M"
+                        class="issuer-logo"
+                    />
+                    <h3>Using Databases with Python</h3>
+                    <div class="cert-meta">University of Michigan · December 2020</div>
+                    <p>SQL and database design using SQLite3, web crawlers, and D3.js data visualization.</p>
+                    <a href="https://coursera.org/verify/762ZWHPRMNH5" target="_blank">View Credential ↗</a>
+                </div>
+            </div>
+        </div>
 
-      <div class="vol-cert-card">
-         <img src="{{ url_for('static', filename='images/university-of-michigan-logo.png') }}"
-              alt="U of M" class="issuer-logo">
-         <h3>Using Databases with Python</h3>
-         <div class="cert-meta">University of Michigan · December 2020</div>
-         <p>SQL and database design using SQLite3, web crawlers, and D3.js data visualization.</p>
-         <a href="https://coursera.org/verify/762ZWHPRMNH5" target="_blank">View Credential ↗</a>
-      </div>
+        <div class="divider"></div>
 
-   </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      CONTACT
 ════════════════════════════════════════ -->
-<div class="section reveal" id="contact" data-animate>
-   <div class="contact-grid">
+        <div class="section reveal" id="contact" data-animate>
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="contact-label">Contact</div>
+                    <h1 class="contact-title">Let's<br /><span>Connect.</span></h1>
+                    <p class="contact-desc">
+                        Actively seeking full-time opportunities in Data Science, Data Engineering, and Product
+                        Management. Let's talk about how I can bring value to your team.
+                    </p>
+                    <div class="contact-socials">
+                        <a href="https://linkedin.com/in/siddheshshankar" target="_blank">
+                            <i class="fa-brands fa-linkedin"></i
+                        ></a>
+                        <a href="https://github.com/SiddheshCodeMaster" target="_blank">
+                            <i class="fa-brands fa-github"></i
+                        ></a>
+                        <a href="https://medium.com/@siddhesh.codemaster.github" target="_blank">
+                            <i class="fa-brands fa-medium"></i
+                        ></a>
+                        <a href="mailto:shankarsiddhesh1606@gmail.com"> <i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
 
-      <div class="contact-left">
-         <div class="contact-label">Contact</div>
-         <h1 class="contact-title">Let's<br><span>Connect.</span></h1>
-         <p class="contact-desc">
-            Actively seeking full-time opportunities in Data Science, Data Engineering,
-            and Product Management. Let's talk about how I can bring value to your team.
-         </p>
-         <div class="contact-socials">
-            <a href="https://linkedin.com/in/siddheshshankar" target="_blank">
-               <i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/SiddheshCodeMaster" target="_blank">
-               <i class="fa-brands fa-github"></i></a>
-            <a href="https://medium.com/@siddhesh.codemaster.github" target="_blank">
-               <i class="fa-brands fa-medium"></i></a>
-            <a href="mailto:shankarsiddhesh1606@gmail.com">
-               <i class="fa-solid fa-envelope"></i></a>
-         </div>
-      </div>
+                <div class="contact-right">
+                    <div class="contact-card">
+                        <div class="contact-icon email"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-info">
+                            <span>Email</span>
+                            <strong id="emailText">shankarsiddhesh1606@gmail.com</strong>
+                        </div>
+                        <button class="copy-btn" onclick="copyText('emailText', this)">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
 
-      <div class="contact-right">
+                    <div class="contact-card">
+                        <div class="contact-icon phone"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-info">
+                            <span>Phone</span>
+                            <strong id="phoneText">+91 77389 46801</strong>
+                        </div>
+                        <button class="copy-btn" onclick="copyText('phoneText', this)">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
 
-         <div class="contact-card">
-            <div class="contact-icon email"><i class="fa-solid fa-envelope"></i></div>
-            <div class="contact-info">
-               <span>Email</span>
-               <strong id="emailText">shankarsiddhesh1606@gmail.com</strong>
+                    <div class="contact-card">
+                        <div class="contact-icon location"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-info">
+                            <span>Location</span>
+                            <strong>Champaign, IL, USA</strong>
+                        </div>
+                    </div>
+
+                    <a
+                        href="{{ url_for('static', filename='resume/Siddhesh_Shankar_Resume.pdf') }}"
+                        download
+                        class="btn-primary"
+                        style="justify-content: center; margin-top: 6px"
+                    >
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
             </div>
-            <button class="copy-btn" onclick="copyText('emailText', this)">
-               <i class="fa-regular fa-copy"></i>
-            </button>
-         </div>
+        </div>
 
-         <div class="contact-card">
-            <div class="contact-icon phone"><i class="fa-solid fa-phone"></i></div>
-            <div class="contact-info">
-               <span>Phone</span>
-               <strong id="phoneText">+91 77389 46801</strong>
-            </div>
-            <button class="copy-btn" onclick="copyText('phoneText', this)">
-               <i class="fa-regular fa-copy"></i>
-            </button>
-         </div>
-
-         <div class="contact-card">
-            <div class="contact-icon location"><i class="fa-solid fa-location-dot"></i></div>
-            <div class="contact-info">
-               <span>Location</span>
-               <strong>Mumbai, India</strong>
-            </div>
-         </div>
-
-         <a href="{{ url_for('static', filename='resume/Siddhesh_Shankar_Resume.pdf') }}"
-            download class="btn-primary" style="justify-content:center; margin-top:6px;">
-            <i class="fa-solid fa-download"></i> Download Resume
-         </a>
-
-      </div>
-   </div>
-</div>
-
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      FOOTER
 ════════════════════════════════════════ -->
-<footer class="footer">
-   <div class="footer-inner">
-      <p class="footer-copy">© 2026 DataSavyWithSiddhesh · Built by Siddhesh Shankar</p>
-      <p class="footer-copy" style="color:var(--accent);">Made with ♥ & Python</p>
-   </div>
-</footer>
+        <footer class="footer">
+            <div class="footer-inner">
+                <p class="footer-copy">© 2026 DataSavyWithSiddhesh · Built by Siddhesh Shankar</p>
+                <p class="footer-copy" style="color: var(--accent)">Made with ♥ & Python</p>
+            </div>
+        </footer>
 
-<!-- ═══════════════════════════════════════
+        <!-- ═══════════════════════════════════════
      SCRIPTS
 ════════════════════════════════════════ -->
-<script>
-   // ── Navbar scroll state ──
-   const navbar = document.getElementById('navbar');
-   window.addEventListener('scroll', () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 20);
-   });
+        <script>
+            // ── Navbar scroll state ──
+            const navbar = document.getElementById("navbar");
+            window.addEventListener("scroll", () => {
+                navbar.classList.toggle("scrolled", window.scrollY > 20);
+            });
 
-   // ── Scroll reveal ──
-   const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-         if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-         }
-      });
-   }, { threshold: 0.08 });
+            // ── Scroll reveal ──
+            const revealObserver = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("visible");
+                        }
+                    });
+                },
+                { threshold: 0.08 }
+            );
 
-   document.querySelectorAll('.reveal, [data-animate]').forEach(el => revealObserver.observe(el));
+            document.querySelectorAll(".reveal, [data-animate]").forEach((el) => revealObserver.observe(el));
 
-   // ── Project filter ──
-   function filterProjects(category, btn) {
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.project-card').forEach(card => {
-         card.style.display = card.dataset.category === category ? 'flex' : 'none';
-      });
-   }
-   document.addEventListener('DOMContentLoaded', () => {
-      filterProjects('ai-ml', document.querySelector('.tab-btn'));
-   });
+            // ── Project filter ──
+            function filterProjects(category, btn) {
+                document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+                btn.classList.add("active");
+                document.querySelectorAll(".project-card").forEach((card) => {
+                    card.style.display = card.dataset.category === category ? "flex" : "none";
+                });
+            }
+            document.addEventListener("DOMContentLoaded", () => {
+                filterProjects("ai-ml", document.querySelector(".tab-btn"));
+            });
 
-   // ── Copy to clipboard ──
-   function copyText(id, btn) {
-      navigator.clipboard.writeText(document.getElementById(id).innerText);
-      btn.classList.add('copied');
-      btn.innerHTML = '✓';
-      setTimeout(() => {
-         btn.classList.remove('copied');
-         btn.innerHTML = '<i class="fa-regular fa-copy"></i>';
-      }, 1500);
-   }
+            // ── Copy to clipboard ──
+            function copyText(id, btn) {
+                navigator.clipboard.writeText(document.getElementById(id).innerText);
+                btn.classList.add("copied");
+                btn.innerHTML = "✓";
+                setTimeout(() => {
+                    btn.classList.remove("copied");
+                    btn.innerHTML = '<i class="fa-regular fa-copy"></i>';
+                }, 1500);
+            }
 
-   // ── Reset scroll on load ──
-   window.addEventListener('load', () => {
-      setTimeout(() => {
-         window.scrollTo({ top: 0, behavior: 'auto' });
-         history.replaceState(null, null, window.location.pathname);
-      }, 100);
-   });
+            // ── Reset scroll on load ──
+            window.addEventListener("load", () => {
+                setTimeout(() => {
+                    window.scrollTo({ top: 0, behavior: "auto" });
+                    history.replaceState(null, null, window.location.pathname);
+                }, 100);
+            });
 
-   function toggleExp(el) {
-      const isOpen = el.classList.contains('open');
-      // Close all
-      document.querySelectorAll('.exp-item').forEach(item => item.classList.remove('open'));
-         // Open clicked if it was closed
-         if (!isOpen) el.classList.add('open');
-         }
-</script>
-
-
-
-</body>
+            function toggleExp(el) {
+                const isOpen = el.classList.contains("open");
+                // Close all
+                document.querySelectorAll(".exp-item").forEach((item) => item.classList.remove("open"));
+                // Open clicked if it was closed
+                if (!isOpen) el.classList.add("open");
+            }
+        </script>
+    </body>
 </html>

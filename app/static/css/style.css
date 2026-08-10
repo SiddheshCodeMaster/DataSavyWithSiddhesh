@@ -1034,25 +1034,35 @@ body::before {
    VOLUNTEERING & CERTIFICATIONS
 ──────────────────────────────────────── */
 .vol-cert-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2px;
-  background: var(--border-soft);
-  border: 1px solid var(--border-soft);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
 .vol-cert-card {
   background: var(--bg-2);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
   padding: 26px 22px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   text-align: left;
-  transition: background .2s;
+  transition: background .2s, border-color .2s;
+  flex: 1 1 300px;
+  max-width: calc(33.333% - 14px);
 }
-.vol-cert-card:hover { background: var(--surface); }
+.vol-cert-card:hover {
+  background: var(--surface);
+  border-color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .vol-cert-card { max-width: calc(50% - 10px); }
+}
+@media (max-width: 600px) {
+  .vol-cert-card { max-width: 100%; }
+}
 
 .issuer-logo {
   width: 56px; height: 56px;
